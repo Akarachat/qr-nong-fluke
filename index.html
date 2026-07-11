@@ -311,10 +311,10 @@
 <body>
   <main class="app">
     <section class="panel game-panel">
-      <div class="eyebrow">✓ HUMAN CHECK</div>
+      <div class="eyebrow">✓ NongFluke QR</div>
       <h1>พิสูจน์ว่าคุณรู้จริง</h1>
       <p class="subtitle">
-        ตอบคำถามให้ครบทุกข้อ แล้วภาพลับจะค่อย ๆ เปิดเผย
+        ตอบคำถามให้ครบทุกข้อ แล้วค่อยโอนมานะ
       </p>
 
       <div class="progress-wrap">
@@ -333,14 +333,14 @@
       </div>
 
       <div class="footer-note">
-        แก้ไขคำถามและรูปภาพได้ในไฟล์ โดยค้นหาคำว่า <b>CONFIG</b>
+        ไม่อยาก <b>ไม่ง่าย</b>
       </div>
     </section>
 
     <section class="panel image-panel">
       <div class="placeholder" id="picture">
         <div>
-          <strong>ภาพลับ</strong>
+          <strong>อะไรเอ๋ย</strong>
           ตอบคำถามให้ครบเพื่อปลดล็อก
         </div>
       </div>
@@ -351,7 +351,7 @@
       <div class="completion" id="completion">
         <div class="completion-box">
           <h2>ปลดล็อกสำเร็จ 🎉</h2>
-          <p>คุณตอบคำถามครบทุกข้อแล้ว</p>
+          <p>เก่งมากคับบ</p>
           <button class="restart" onclick="restartGame()">เล่นใหม่</button>
         </div>
       </div>
@@ -364,7 +364,7 @@
        ========================= */
 
     const secretImageUrl =
-      "qr.png";
+      "qr.jpg";
 
     const questions = [
       {
@@ -390,7 +390,7 @@
       {
         question: "พี่เค้กหยุดวันไหน",
         choices: ["วันอาทิตย์", "วันนี้", "วันก่อน", "ไม่หยุด"],
-        answer: 4
+        answer: 0
       }
     ];
 
@@ -497,7 +497,7 @@
       document.querySelectorAll(".tile").forEach(tile => tile.classList.add("revealed"));
       lockBadge.textContent = "🔓 ปลดล็อกแล้ว";
       questionNo.textContent = "สำเร็จ";
-      questionText.textContent = "คุณตอบครบทุกข้อแล้ว!";
+      questionText.textContent = "เก่งมากคับ!";
       answers.innerHTML = "";
       feedback.textContent = "";
       completion.classList.add("show");
